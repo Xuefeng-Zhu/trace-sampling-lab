@@ -1,0 +1,12 @@
+run,policy,calls,selected,failures,visible,both_neighbors,tool_time_pct
+m4,longest,1385,132,35,9,0,91.44
+m4,failure-aware,1385,132,35,35,35,74.99
+m4,original,1385,30,35,1,0,70.67
+run28,longest,1168,64,21,3,NA,95.09
+run28,failure-aware,1168,64,21,21,NA,93.36
+run38,longest,1500,64,31,5,NA,93.3
+run38,failure-aware,1500,64,31,31,NA,89.56
+run39,longest,983,64,20,6,NA,89.5
+run39,failure-aware,983,64,20,20,NA,88.25
+run40,longest,675,64,13,3,NA,92.34
+run40,failure-aware,675,64,13,13,NA,91.74
